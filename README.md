@@ -736,7 +736,7 @@
 
 ## Swift 
 
-- [xy-tuoren/MSnip](https://github.com/xy-tuoren/MSnip) - Native macOS screenshot & translation app (~3 MB, pure Swift, zero deps): Snipaste-style capture & pins + Bob-style selection translation, plus scrolling capture, GIF/MP4 recording, offline OCR & LaTe
+- [xy-tuoren/MSnip](https://github.com/xy-tuoren/MSnip) - Free ~3 MB native Swift macOS alternative to CleanShot X & Shottr: screenshots, scrolling capture, GIF/MP4, offline OCR, translation & Liquid Glass.
 - [lihaoyun6/AirBattery](https://github.com/lihaoyun6/AirBattery) - Get the battery usage of all your devices on your Mac and put them on the Dock / Menu Bar / Widget! && 在Mac上获取你所有设备的电量信息并显示在Dock / 状态栏 / 小组件上!
 - [bylinxx/MacCalendar](https://github.com/bylinxx/MacCalendar) - 完全免费&开源的小而美 macOS 菜单栏日历App(带小组件)，支持中国农历、节假日、放假安排、系统日程、个性化配置等
 - [insidegui/VirtualBuddy](https://github.com/insidegui/VirtualBuddy) - Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4
